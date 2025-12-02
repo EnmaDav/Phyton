@@ -1,0 +1,23 @@
+#Titulo
+print("Generador de Avatares")
+#Demana característiques
+NombreyApellido = input("Introdueix el nom i cognoms: ")
+Nombre = input("Introdueix el nom del teu avatar: ")
+PriApellido = input("Introdueix el primer cognom del teu avatar: ")
+SegApellido = input("Introdueix el segon cognom del teu avatar: ")
+Edad = int(input("Introdueix l'edat del teu avatar: "))
+Inteligencia = float(input("Introdueix la intel·ligència(1-10) del teu avatar: "))
+Velocidad = float(input("Introdueix la velocitat(1-10) del teu avatar: "))
+Fuerza = float(input("Introdueix la força(1-10) del teu avatar: "))
+Descripción = input("Introdueix una descripció del teu avatar: " "\n")
+#Descripción avatar
+print(str("Mi nombre y apellido: " + NombreyApellido))
+print("Descripció de l'avatar:")
+print(str("Su nombre es " + Nombre + " " + PriApellido + " " + SegApellido))
+print("Edat: " + str(Edad) + " anys")
+print("Intel·ligència: " + str(Inteligencia))
+print("Velocitat: " + str(Velocidad))
+print("Força: " + str(Fuerza))
+print("Característiques totals: "  + str((Inteligencia + Velocidad + Fuerza)/3))
+print("Descripció: " + "\n" + Descripción)
+print("Avatar generat correctament!")
